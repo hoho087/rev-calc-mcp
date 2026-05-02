@@ -1,0 +1,35 @@
+{
+  "name": "rev-calc-mcp",
+  "version": "0.1.0",
+  "description": "MCP server with deterministic reverse-engineering and security-research calculations.",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "rev-calc-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', 0o755)\"",
+    "start": "node build/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "mcp",
+    "reverse-engineering",
+    "binary-analysis",
+    "ctf",
+    "pwn"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "iced-x86": "^1.21.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.2.4"
+  }
+}
